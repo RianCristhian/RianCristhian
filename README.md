@@ -32,6 +32,18 @@ I like standardizing: when every project ships the same way, nobody has to memor
 
 ---
 
+## 👾 Contributions, arcade style
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RianCristhian/RianCristhian/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RianCristhian/RianCristhian/output/pacman-contribution-graph.svg">
+    <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/RianCristhian/RianCristhian/output/pacman-contribution-graph.svg">
+  </picture>
+</div>
+
+---
+
 ## 📫 Contact
 
 <div align="center">
