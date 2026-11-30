@@ -1,14 +1,14 @@
-## 👨‍💻 Sobre mim
+## 👨‍💻 About me
 
-Trabalho com **DevOps**: provisiono e mantenho a infraestrutura em que os times de produto entregam.
-No dia a dia isso significa:
+I work in **DevOps**: I provision and maintain the infrastructure product teams ship on.
+Day to day, that means:
 
-- 🏗️ **Infra como código**: módulos Terraform e roles Ansible reutilizáveis, versionados e com release
-- 🚀 **CI/CD**: pipelines no GitHub Actions do commit ao deploy, com segredos fora do código
-- ☸️ **Runtime**: Kubernetes e Docker Compose, com o Compose como plano de contingência
-- 📈 **Observabilidade**: métricas, logs e alertas no Grafana, para saber do problema antes do usuário
+- 🏗️ **Infrastructure as code**: reusable, versioned and released Terraform modules and Ansible roles
+- 🚀 **CI/CD**: GitHub Actions pipelines from commit to deploy, with secrets kept out of the code
+- ☸️ **Runtime**: Kubernetes and Docker Compose, with Compose as the fallback plan
+- 📈 **Observability**: metrics, logs and alerts in Grafana, to catch problems before users do
 
-Gosto de padronizar: quando cada projeto sobe do mesmo jeito, ninguém precisa decorar exceção.
+I like standardizing: when every project ships the same way, nobody has to memorize exceptions.
 
 ---
 
@@ -32,7 +32,7 @@ Gosto de padronizar: quando cada projeto sobe do mesmo jeito, ninguém precisa d
 
 ---
 
-## 📫 Contato
+## 📫 Contact
 
 <div align="center">
 
