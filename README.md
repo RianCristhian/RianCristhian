@@ -1,6 +1,14 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=22&duration=2000&pause=1000&color=fe428e&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Eu+sou+o+Rian+%F0%9F%91%8B;DevOps+%E2%80%A2+Infraestrutura+como+c%C3%B3digo;Do+commit+ao+deploy%2C+com+observabilidade" />
-</div>
+## 👨‍💻 Sobre mim
+
+Trabalho com **DevOps**: provisiono e mantenho a infraestrutura em que os times de produto entregam.
+No dia a dia isso significa:
+
+- 🏗️ **Infra como código**: módulos Terraform e roles Ansible reutilizáveis, versionados e com release
+- 🚀 **CI/CD**: pipelines no GitHub Actions do commit ao deploy, com segredos fora do código
+- ☸️ **Runtime**: Kubernetes e Docker Compose, com o Compose como plano de contingência
+- 📈 **Observabilidade**: métricas, logs e alertas no Grafana, para saber do problema antes do usuário
+
+Gosto de padronizar: quando cada projeto sobe do mesmo jeito, ninguém precisa decorar exceção.
 
 ---
 
