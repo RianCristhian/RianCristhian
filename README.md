@@ -4,20 +4,6 @@
 
 ---
 
-## 👨‍💻 Sobre mim
-
-Trabalho com **DevOps**: provisiono e mantenho a infraestrutura em que os times de produto entregam.
-No dia a dia isso significa:
-
-- 🏗️ **Infra como código**: módulos Terraform e roles Ansible reutilizáveis, versionados e com release
-- 🚀 **CI/CD**: pipelines no GitHub Actions do commit ao deploy, com segredos fora do código
-- ☸️ **Runtime**: Kubernetes e Docker Compose, com o Compose como plano de contingência
-- 📈 **Observabilidade**: métricas, logs e alertas no Grafana, para saber do problema antes do usuário
-
-Gosto de padronizar: quando cada projeto sobe do mesmo jeito, ninguém precisa decorar exceção.
-
----
-
 ## 🧰 Stack
 
 <div align="center">
